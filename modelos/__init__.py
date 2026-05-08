@@ -7,9 +7,11 @@ from .infraccion import Infraccion
 from .exceso_velocidad import ExcesoVelocidad
 from .semaforo_rojo import SemaforoRojo
 from .mal_parqueo import MalParqueo
+from .trayecto import Trayecto
 
 __all__ = [
     "Conductor",
     "Vehiculo", "Taxi", "Mensajeria", "TransportePublico",
     "Infraccion", "ExcesoVelocidad", "SemaforoRojo", "MalParqueo",
+    "Trayecto",
 ]
