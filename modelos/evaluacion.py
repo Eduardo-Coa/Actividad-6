@@ -28,9 +28,7 @@ class EvaluacionConduccion:
     def calcular_puntaje(self) -> float:
         """
         Descuenta puntos según la gravedad de cada infracción en los trayectos.
-
-        Usa polimorfismo: llama calcular_gravedad() sin conocer el tipo concreto
-        de infracción (ExcesoVelocidad, SemaforoRojo, MalParqueo).
+        
         """
         puntaje = 100
         for trayecto in self.trayectos_evaluados:
