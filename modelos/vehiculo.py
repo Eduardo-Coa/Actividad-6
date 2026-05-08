@@ -1,4 +1,4 @@
-"""Módulo que define la clase abstracta Vehiculo."""
++"""Módulo que define la clase abstracta Vehiculo."""
 
 from abc import ABC, abstractmethod
 
